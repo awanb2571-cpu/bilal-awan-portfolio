@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Bilal Awan Portfolio",
+  "description": "A high-conversion professional portfolio for Bilal Awan, an international-grade Website & AI Chatbots Designer and Video Editor based in Quetta, Pakistan.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
